@@ -1,4 +1,4 @@
-public class bruteforce {
+public class DuplicateBruteForce {
     public static void main(String[] args) {
 
         int[] arr = {101, 205, 301, 205, 405, 101, 501};

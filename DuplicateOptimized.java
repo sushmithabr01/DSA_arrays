@@ -1,6 +1,6 @@
 import java.util.HashSet;
 
-public class optimized {
+public class DuplicateOptimized {
 
     public static void main(String[] args) {
 

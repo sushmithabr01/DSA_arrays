@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 public class ConsecutiveBruteForce {
     public static void main(String[] args) {
 
@@ -53,7 +52,6 @@ public class ConsecutiveBruteForce {
         System.out.println("Length: " + longest);
     }
 }
-=======
 public class ConsecutiveBruteForce {
     public static void main(String[] args) {
 
@@ -108,4 +106,3 @@ public class ConsecutiveBruteForce {
         System.out.println("Length: " + longest);
     }
 }
->>>>>>> origin/main
